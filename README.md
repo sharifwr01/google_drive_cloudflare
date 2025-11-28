@@ -1,3 +1,39 @@
+# Google Drive File Share
+
+A powerful and secure file sharing application built on Cloudflare Workers that allows you to share files from your Google Drive with a beautiful web interface.
+
+![File Share](https://img.shields.io/badge/Google%20Drive-File%20Share-blue)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+## 🌟 Features
+
+### 🔐 Authentication & Security
+- **Admin Panel** with password protection
+- Secure session management with HTTP-only cookies
+- Role-based access control for upload/delete operations
+
+### 📁 File Management
+- **Browse** files and folders with intuitive navigation
+- **Upload** multiple files with drag & drop support
+- **Download** files directly or via shareable links
+- **Delete** files (admin only)
+- **Breadcrumb navigation** for easy folder traversal
+
+### 👁️ File Preview & Media Support
+- **Image Preview**: View images directly in the browser
+- **Video Player**: Stream videos with native HTML5 player
+- **Audio Player**: Listen to audio files in-browser
+- **File Type Icons**: Beautiful Font Awesome icons for all file types
+- **Unsupported Files**: Graceful fallback for non-previewable files
+
+### 📱 User Experience
+- **Responsive Design** works on desktop and mobile
+- **File Size Formatting** (KB, MB, GB, TB)
+- **Copy Shareable Links** with one click
+- **Loading States** and error handling
+- **Empty State** handling for better UX
+
 # Public Google Drive File Sharing Setup Guide
 
 ## 📋 এই System কি করে?
